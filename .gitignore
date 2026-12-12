@@ -1,0 +1,39 @@
+﻿# Dependencies & build artifacts
+node_modules/
+packages/*/node_modules/
+.next/
+packages/nextjs/.next/
+out/
+packages/nextjs/out/
+cache/
+packages/hardhat/cache/
+artifacts/
+packages/hardhat/artifacts/
+typechain-types/
+packages/hardhat/typechain-types/
+coverage/
+packages/hardhat/coverage/
+
+# Template & AI tool clutter
+templates/
+.agents/
+.claude/
+.cursor/
+.opencode/
+.husky/
+.yarn/
+.mcp.json
+opencode.json
+AGENTS.md.template.mjs
+CLAUDE.md
+README.md.template.mjs
+.gitignore.template.mjs
+skills-lock.json
+
+# Env & local files
+.env
+.env.local
+.env*.local
+*.log
+.DS_Store
+Thumbs.db
